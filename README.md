@@ -153,16 +153,16 @@ edbm-meeting-room-management/
 │   ├── components/            # Composants React
 │   └── styles/                # Feuilles de style
 ├── edbm-meeting-room-management-infrastructure/
-├── database/
-│   └── base_de_donnee.sql
-├── deployment/
-│   ├── scripts/
-│   │   ├── start.sh, start.bat, fix-deployment.bat, etc.
-│   ├── docker/
-│   │   ├── docker-compose.yml, Dockerfile.frontend, Dockerfile.backend
-│   └── guides/
-│       ├── DEPLOYMENT_GUIDE.md, TROUBLESHOOTING.md, etc.
-└── README.md
+    ├── database/
+    │   └── base_de_donnee.sql
+    ├── deployment/
+    │   ├── scripts/
+    │   │   ├── start.sh, start.bat, fix-deployment.bat, etc.
+    │   ├── docker/
+    │   │   ├── docker-compose.yml, Dockerfile.frontend, Dockerfile.backend
+    │   └── guides/
+    │       ├── DEPLOYMENT_GUIDE.md, TROUBLESHOOTING.md, etc.
+    └── README.md
 
 ```
 
