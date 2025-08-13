@@ -20,14 +20,14 @@ Application web complète de gestion et de réservation des salles de réunion p
 - **ORM** : Hibernate / JPA
 - **Sécurité** : Spring Security avec JWT
 - **Email** : Spring Mail avec SMTP
-- **Tests** : JUnit 5, Mockito
+
 
 ### Frontend
 - **Framework** : Next.js 14 (React)
 - **Styling** : CSS Modules
 - **UI Components** : Composants personnalisés
 - **Icons** : Font Awesome
-- **Tests** : Jest, React Testing Library
+
 
 ## 📋 Prérequis
 
@@ -152,8 +152,18 @@ edbm-meeting-room-management/
 │   ├── pages/                  # Pages Next.js
 │   ├── components/            # Composants React
 │   └── styles/                # Feuilles de style
-├── docker-compose.yml
+├── edbm-meeting-room-management-infrastructure/
+├── database/
+│   └── base_de_donnee.sql
+├── deployment/
+│   ├── scripts/
+│   │   ├── start.sh, start.bat, fix-deployment.bat, etc.
+│   ├── docker/
+│   │   ├── docker-compose.yml, Dockerfile.frontend, Dockerfile.backend
+│   └── guides/
+│       ├── DEPLOYMENT_GUIDE.md, TROUBLESHOOTING.md, etc.
 └── README.md
+
 ```
 
 ## 🔍 API Endpoints Principaux
